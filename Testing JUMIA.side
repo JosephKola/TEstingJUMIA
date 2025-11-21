@@ -1,0 +1,266 @@
+{
+  "id": "eebdadc6-1a46-40e2-8881-1a46893cd612",
+  "version": "2.0",
+  "name": "Testing JUMIA",
+  "url": "https://www.jumia.com",
+  "tests": [{
+    "id": "6046d109-bf50-4d75-b228-8d54676e37ef",
+    "name": "Untitled",
+    "commands": []
+  }, {
+    "id": "d1960671-6a83-4ac9-90cc-115f734eff84",
+    "name": "InvalidCardNumber",
+    "commands": [{
+      "id": "8ea87135-1f1c-474e-ae49-5cce79fb1eec",
+      "comment": "",
+      "command": "open",
+      "target": "https://www.jumia.com.ng/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "eb4a9a39-b35c-4382-81bc-054c0a8654c6",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1366x707",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a2798b3b-30fc-44f8-aa4e-ccc086ce8df7",
+      "comment": "",
+      "command": "click",
+      "target": "id=fi-q",
+      "targets": [
+        ["id=fi-q", "id"],
+        ["name=q", "name"],
+        ["css=#fi-q", "css:finder"],
+        ["xpath=//input[@id='fi-q']", "xpath:attributes"],
+        ["xpath=//form[@id='search']/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "870f20fd-0552-478d-90c7-2a76c9f4bfea",
+      "comment": "",
+      "command": "type",
+      "target": "id=fi-q",
+      "targets": [
+        ["id=fi-q", "id"],
+        ["name=q", "name"],
+        ["css=#fi-q", "css:finder"],
+        ["xpath=//input[@id='fi-q']", "xpath:attributes"],
+        ["xpath=//form[@id='search']/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "lap"
+    }, {
+      "id": "db0e5ae2-54f0-4513-891d-41794b9cf72a",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=laptop",
+      "targets": [
+        ["linkText=laptop", "linkText"],
+        ["css=.sec:nth-child(2) > .itm:nth-child(1)", "css:finder"],
+        ["xpath=//form[@id='search']/div/div/section[2]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/catalog/?q=laptop')]", "xpath:href"],
+        ["xpath=//section[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'laptop')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "5bb12d53-affd-49fe-9c9b-7922bd4174c4",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.prd:nth-child(50) .img",
+      "targets": [
+        ["css=.prd:nth-child(50) .img", "css:finder"],
+        ["xpath=//img[@alt='DELL Latitude 7490 Intel Core I7- 1TB SSD/16GB RAM BACKLIGHT KEYBOARD/WIN 11 PRO+BAG']", "xpath:img"],
+        ["xpath=//div[@id='jm']/main/div[2]/div[3]/section/div[2]/article[49]/a/div/img", "xpath:idRelative"],
+        ["xpath=//article[49]/a/div/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c86313e7-0260-45ec-a1c2-660ba9ac4656",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,982)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f6838249-1b02-4db5-bf19-3f3ba1d5162a",
+      "comment": "",
+      "command": "click",
+      "target": "css=.prd:nth-child(48) .add",
+      "targets": [
+        ["css=.prd:nth-child(48) .add", "css:finder"],
+        ["xpath=(//button[@type='button'])[53]", "xpath:attributes"],
+        ["xpath=//div[@id='jm']/main/div[2]/div[3]/section/div[2]/article[47]/footer/div/button", "xpath:idRelative"],
+        ["xpath=//article[47]/footer/div/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "2d12fd89-b6ec-4604-90eb-033785125120",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_prim:nth-child(3) > .ic",
+      "targets": [
+        ["css=.\\_prim:nth-child(3) > .ic", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "ac1e67e3-671b-4687-aba1-42cad694498b",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Go to Cart",
+      "targets": [
+        ["linkText=Go to Cart", "linkText"],
+        ["css=.-ptm > .\\_prim", "css:finder"],
+        ["xpath=//a[contains(text(),'Go to Cart')]", "xpath:link"],
+        ["xpath=//div[@id='pop']/div/section/div/footer/a", "xpath:idRelative"],
+        ["xpath=(//a[contains(@href, '/cart/')])[2]", "xpath:href"],
+        ["xpath=//footer/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Go to Cart')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "5b936b2b-9524-4dc6-881c-bee29c903879",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "linkText=Checkout (₦ 485,000)",
+      "targets": [
+        ["linkText=Checkout (₦ 485,000)", "linkText"],
+        ["css=.-bt > .btn", "css:finder"],
+        ["xpath=//a[contains(text(),'Checkout (₦ 485,000)')]", "xpath:link"],
+        ["xpath=//div[@id='jm']/main/div/div[2]/div/article/div[2]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/checkout/summary/')]", "xpath:href"],
+        ["xpath=//article/div[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Checkout (₦ 485,000)')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "de624ab4-f767-4894-90a4-ce1eb6bb3837",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.dpdw:nth-child(2) .-fsh0 > .ic > use",
+      "targets": [
+        ["css=.dpdw:nth-child(2) .-fsh0 > .ic > use", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "b8e16718-b9a7-4041-b0f0-c78900c37c17",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.dpdw:nth-child(2) .-fsh0 > .ic > use",
+      "targets": [
+        ["css=.dpdw:nth-child(2) .-fsh0 > .ic > use", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "5d412675-092a-4c30-ad55-0b764ce6fb3e",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Checkout (₦ 485,000)",
+      "targets": [
+        ["linkText=Checkout (₦ 485,000)", "linkText"],
+        ["css=.-bt > .btn", "css:finder"],
+        ["xpath=//a[contains(text(),'Checkout (₦ 485,000)')]", "xpath:link"],
+        ["xpath=//div[@id='jm']/main/div/div[2]/div/article/div[2]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/checkout/summary/')]", "xpath:href"],
+        ["xpath=//article/div[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Checkout (₦ 485,000)')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "d1053eb3-4f9f-454d-921e-6effa890db5c",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_prim",
+      "targets": [
+        ["css=.\\_prim", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//form[@id='summaryForm']/button", "xpath:idRelative"],
+        ["xpath=//article/form/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Confirm order')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "b37b0a38-f545-45ff-ae6a-b00284f1cb9d",
+      "comment": "",
+      "command": "click",
+      "target": "css=.card-header:nth-child(6) .select-image",
+      "targets": [
+        ["css=.card-header:nth-child(6) .select-image", "css:finder"],
+        ["xpath=//img[contains(@src,'https://content-pay.jumia.com.ng/image/card-select.png')]", "xpath:img"],
+        ["xpath=//div[@id='visible-cards']/div/form/div/div/img", "xpath:idRelative"],
+        ["xpath=//form/div/div/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "8fe856e9-eb45-41ba-88fc-e9b5cb9d0388",
+      "comment": "",
+      "command": "click",
+      "target": "id=pay-now-btn",
+      "targets": [
+        ["id=pay-now-btn", "id"],
+        ["css=#pay-now-btn", "css:finder"],
+        ["xpath=//button[@id='pay-now-btn']", "xpath:attributes"],
+        ["xpath=//div[@id='visible-cards']/div[6]/div/button", "xpath:idRelative"],
+        ["xpath=//button", "xpath:position"],
+        ["xpath=//button[contains(.,'PAY NOW: ₦ 486,400.00')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "d9eb745c-d58a-428a-b70a-7ea7ba54c258",
+      "comment": "",
+      "command": "type",
+      "target": "id=cardNumber",
+      "targets": [
+        ["id=cardNumber", "id"],
+        ["name=number", "name"],
+        ["css=#cardNumber", "css:finder"],
+        ["xpath=//input[@id='cardNumber']", "xpath:attributes"],
+        ["xpath=//div[@id='card-form']/form/div/div/div/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "2356 7889 9092 6777"
+    }, {
+      "id": "b20edeca-dda1-4ca0-8557-64092587dc10",
+      "comment": "",
+      "command": "click",
+      "target": "css=.form-group-error",
+      "targets": [
+        ["css=.form-group-error", "css:finder"],
+        ["xpath=//div[@id='card-form']/form/div/div/div/div[2]", "xpath:idRelative"],
+        ["xpath=//div/div/div/div[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "94ef5b65-c798-41a8-b1de-847c4b214e7f",
+      "comment": "",
+      "command": "verifyText",
+      "target": "css=.form-group-error",
+      "targets": [
+        ["css=.form-group-error", "css:finder"],
+        ["xpath=//div[@id='card-form']/form/div/div/div/div[2]", "xpath:idRelative"],
+        ["xpath=//div/div/div/div[2]", "xpath:position"]
+      ],
+      "value": "Invalid card number"
+    }, {
+      "id": "c88a264f-5988-495b-9b0c-68cb3293baa8",
+      "comment": "",
+      "command": "close",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "7e3d7017-907a-4abc-8ade-3826e1b7a389",
+    "name": "Jumiatestonwrongbanknumber",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": []
+  }],
+  "urls": ["https://www.jumia.com/"],
+  "plugins": []
+}
